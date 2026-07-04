@@ -98,7 +98,8 @@ img {
     justify-content: flex-end;
 }
 
-.nav-links a {
+.nav-links a,
+.nav-links .nav-status {
     color: rgba(247, 248, 251, 0.62);
     text-decoration: none;
     font-size: 0.92rem;
@@ -114,12 +115,18 @@ img {
 }
 
 .nav-links .nav-cta {
+    display: inline-flex;
+    align-items: center;
     color: #d7eaff;
     border: 1px solid rgba(10, 132, 255, 0.36);
     background: rgba(10, 132, 255, 0.08);
 }
 
-.nav-links .nav-cta:hover {
+.nav-links .nav-status {
+    cursor: default;
+}
+
+.nav-links a.nav-cta:hover {
     background: rgba(10, 132, 255, 0.17);
     border-color: rgba(10, 132, 255, 0.55);
 }
@@ -189,6 +196,17 @@ img {
     background: #2492ff;
     border-color: #2492ff;
     box-shadow: 0 16px 42px rgba(10, 132, 255, 0.32);
+}
+
+.btn-status {
+    cursor: default;
+}
+
+.btn-status:hover {
+    transform: none;
+    background: var(--blue);
+    border-color: var(--blue);
+    box-shadow: 0 12px 34px rgba(10, 132, 255, 0.24);
 }
 
 .btn-secondary {
