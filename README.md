@@ -4,7 +4,7 @@ Static GitHub Pages site for SpacepadX.
 
 ## Local Preview
 
-Open `index.html` directly in a browser, or serve the folder:
+Serve the folder locally so root-relative asset and route links behave like GitHub Pages:
 
 ```sh
 python3 -m http.server 8000
@@ -14,15 +14,11 @@ Then open `http://localhost:8000`.
 
 ## GitHub Pages Deployment
 
-This folder is intended to become its own repository, published from the repository root.
+This repository is published from the repository root with GitHub Pages.
 
-1. Create a new GitHub repository, for example `spacepadx-website`.
-2. Push the contents of this folder to the new repository's `main` branch.
-3. In GitHub, open the repository settings.
-4. Go to `Settings` -> `Pages`.
-5. Under `Build and deployment`, set `Source` to `GitHub Actions`.
-6. The included `.github/workflows/pages.yml` workflow will deploy the static site on each push to `main`.
-7. Set the custom domain to `spacepadx.com` in the Pages settings and enable `Enforce HTTPS` after DNS has propagated.
+1. Push changes to the repository's `main` branch.
+2. The included `.github/workflows/pages.yml` workflow deploys the static site on each push to `main`.
+3. GitHub Pages is configured for the custom domain `spacepadx.com` with HTTPS enforced.
 
 The included `CNAME` file contains:
 
@@ -42,22 +38,22 @@ A        @      185.199.108.153       Automatic
 A        @      185.199.109.153       Automatic
 A        @      185.199.110.153       Automatic
 A        @      185.199.111.153       Automatic
-CNAME    www    <github-user>.github.io Automatic
+CNAME    www    kin-yee.github.io       Automatic
 ```
 
-Replace `<github-user>` with the GitHub account or organization that owns the repository. For example, if the repository lives under `hoyelam`, use:
+The `www` value should point to the GitHub organization host:
 
 ```text
-hoyelam.github.io
+kin-yee.github.io
 ```
 
-Wait for DNS to propagate, then return to GitHub Pages settings and verify the domain. Once GitHub reports the domain is working, enable `Enforce HTTPS`.
+Wait for DNS to propagate, then confirm GitHub Pages still reports the custom domain as valid with HTTPS enforced.
 
 ## Assets
 
 The app icon and screenshots are copied from `../spacepadx-ios`:
 
-- `images/AppLogo.png`
+- `apple-touch-icon.png`
 - `images/screenshots/ipad-upcoming-map-list.webp`
 - `images/screenshots/ipad-launch-detail.webp`
 - `images/screenshots/iphone-upcoming-map-list.webp`
