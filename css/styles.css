@@ -99,6 +99,11 @@ img {
 }
 
 .nav-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
     color: rgba(247, 248, 251, 0.62);
     text-decoration: none;
     font-size: 0.92rem;
@@ -140,10 +145,20 @@ img {
     z-index: 2;
 }
 
+.hero-eyebrow {
+    display: block;
+    margin-bottom: 16px;
+    color: var(--blue);
+    font-size: 0.88rem;
+    font-weight: 760;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
 .hero h1 {
     margin: 0;
-    font-size: clamp(3.8rem, 6vw, 5.7rem);
-    line-height: 0.95;
+    font-size: clamp(3.1rem, 5.4vw, 5rem);
+    line-height: 1;
     font-weight: 780;
     letter-spacing: 0;
 }
@@ -561,6 +576,15 @@ img {
     text-decoration: none;
     font-size: 0.92rem;
     transition: color 0.2s ease;
+}
+
+.footer-links a,
+.footer-credit a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
 }
 
 .footer-links a:hover,

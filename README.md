@@ -12,6 +12,16 @@ python3 -m http.server 8000
 
 Then open `http://localhost:8000`.
 
+## Verification
+
+Run the offline SEO regression check before publishing:
+
+```sh
+node scripts/check-seo.mjs
+```
+
+The check validates canonical URLs, indexability, titles, descriptions, H1 targeting, image metadata, rendered JSON-LD source, the sitemap, and `robots.txt`.
+
 ## GitHub Pages Deployment
 
 This repository is published from the repository root with GitHub Pages.
